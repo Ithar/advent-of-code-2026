@@ -298,3 +298,9 @@ yarn-error.log*
 Thumbs.db
 # Folder config file
 Desktop.ini
+
+######################
+# Project Ignores
+######################
+/main
+/src/day-1/dusty_shed
