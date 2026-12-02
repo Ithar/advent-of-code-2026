@@ -37,13 +37,21 @@ And as ever, if it compiles, ship it. 🎄
 | *Language*                  | Rust                     | 0.0.0   |
 | *Package Manager*           | Cargo                         | 0.0.0   |
 
-
-### Application Run (IntelliJ)
-
-### Application Run
-
 #### Default branch
 `main`
+
+#### Install Setup
+```shell
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+-- rustup self uninstall
+```
+
+### Application Run
+```shell
+rustc main.rs
+./main
+```
+
 
 
 ### LLM Evaluation Matrix
@@ -54,5 +62,5 @@ And as ever, if it compiles, ship it. 🎄
 | *Calude*      | *    |
 | *Gemini*      |     |
 | *Perplexity*      |     |
-| *Kimik*      |     |
+| *Kimi K3*      |     |
 
