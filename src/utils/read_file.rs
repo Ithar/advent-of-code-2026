@@ -21,3 +21,9 @@ pub fn read_as_int_list(path: impl AsRef<Path>) -> io::Result<Vec<i32>> {
         })
         .collect()
 }
+
+
+pub fn read_as_char_list(path: impl AsRef<Path>) -> io::Result<Vec<char>> {
+    let contents = read_file(path)?;
+    Ok(contents.chars().collect())
+}
