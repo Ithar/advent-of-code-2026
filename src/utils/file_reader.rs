@@ -1,5 +1,5 @@
-use std::fs;
-use std::io;
+use std::fs::{self, File};
+use std::io::{self, BufRead, BufReader};
 use std::path::Path;
 
 pub fn read_file(path: impl AsRef<Path>) -> io::Result<String> {
@@ -22,8 +22,19 @@ pub fn read_as_int_list(path: impl AsRef<Path>) -> io::Result<Vec<i32>> {
         .collect()
 }
 
-
 pub fn read_as_char_list(path: impl AsRef<Path>) -> io::Result<Vec<char>> {
     let contents = read_file(path)?;
     Ok(contents.chars().collect())
+}
+
+pub fn read_as_char_grid(path: impl AsRef<Path>) -> io::Result<Vec<Vec<char>>> {
+    let file = File::open(path)?;
+    let reader = BufReader::new(file);
+    let mut grid = Vec::new();
+
+    for line in reader.lines() {
+        grid.push(line?.chars().collect());
+    }
+
+    Ok(grid)
 }
