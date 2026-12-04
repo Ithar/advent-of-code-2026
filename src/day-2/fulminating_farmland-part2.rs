@@ -1,7 +1,7 @@
 use std::collections::HashMap;
 use std::io;
 
-#[path = "../utils/read_file.rs"]
+#[path = "../utils/file_reader.rs"]
 pub mod utils;
 
 static FILE_PATH: &str = "inputs/data.txt"; // rybryb(32) |vrvbvg(33) | groovyyoyo(55) | roygbvroygbvroygbv(103)

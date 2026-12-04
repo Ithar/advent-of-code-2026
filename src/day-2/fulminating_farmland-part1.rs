@@ -1,6 +1,6 @@
 use std::io;
 
-#[path = "../utils/read_file.rs"]
+#[path = "../utils/file_reader.rs"]
 pub mod utils;
 
 static FILE_PATH: &str = "inputs/data.txt"; // obbvb | roygbv | vbgyor | vvvvvv
